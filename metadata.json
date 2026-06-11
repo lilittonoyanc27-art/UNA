@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Articles (Armenian)",
+  "description": "Իսպաներենի որոշյալ և անորոշ հոդերի (արտիկլների) ուսուցման ծրագիր հայախոսների համար՝ տեսական բացատրություններով և 6 խաղերով։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
